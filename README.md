@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [glideapps/quicktype]() - Issuesed
 * [crimx/ext-saladict]() - Watched
 * [cxwx/rslime.nvim]() - Pushed
-* [cxwx/homebrew-cxbrew]() - Pushed
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Smoky haze +33°F**
+**Beijing, China** 🌤️ **Smoky haze +42°F**
 <!--END_SECTION:weather-->
 
 </div>

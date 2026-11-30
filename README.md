@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [cxwx/copyForAI.nvim]() - Pushed
 * [ProveRiemannHypothesis/ProveRiemannHypothesis.github.io]() - Watched
 * [glideapps/quicktype]() - Issuesed
-* [crimx/ext-saladict]() - Watched
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Smoky haze +56°F**
+**Beijing, China** 🌤️ **Smoky haze +39°F**
 <!--END_SECTION:weather-->
 
 </div>

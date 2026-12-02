@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
-* [cxwx/homebrew-cxbrew]() - Createed
-* [cxwx/homebrew-cxbrew]() - PullRequested
-* [cxwx/homebrew-cxbrew]() - Issuesed
+* [scarsty/kys-cpp]() - Forked
+* [scarsty/kys-cpp]() - Watched
+* [leblocks/treetags.nvim]() - Issuesed
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Unknown**
+**Beijing, China** 🌤️ **Smoky haze +45°F**
 <!--END_SECTION:weather-->
 
 </div>

@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
-* [scarsty/kys-cpp]() - Forked
-* [scarsty/kys-cpp]() - Watched
-* [leblocks/treetags.nvim]() - Issuesed
+* [cxwx/goldbach-proofs]() - Watched
+* [CGandGameEngineLearner/goldbach-proofs]() - Forked
+* [asmvik/yabai]() - Watched
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Smoky haze +45°F**
+**Beijing, China** 🌤️ **Smoky haze +38°F**
 <!--END_SECTION:weather-->
 
 </div>

@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [macdaddie/ai-proofread.nvim]() - Issuesed
+* [cxwx/homebrew-cxbrew]() - Pushed
 * [cxwx/goldbach-proofs]() - Watched
-* [CGandGameEngineLearner/goldbach-proofs]() - Forked
-* [asmvik/yabai]() - Watched
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Smoky haze +38°F**
+**Beijing, China** 🌤️ **Smoky haze +44°F**
 <!--END_SECTION:weather-->
 
 </div>

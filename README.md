@@ -35,8 +35,8 @@
 
 <!--START_SECTION:activity-->
 * [macdaddie/ai-proofread.nvim]() - Issuesed
-* [cxwx/homebrew-cxbrew]() - Pushed
-* [cxwx/goldbach-proofs]() - Watched
+* [cxwx/homebrew-cxbrew]() - PullRequested
+* [cxwx/homebrew-cxbrew]() - Issuesed
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Smoky haze +44°F**
+**Beijing, China** 🌤️ **Smoky haze +38°F**
 <!--END_SECTION:weather-->
 
 </div>

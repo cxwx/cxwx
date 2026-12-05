@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [cxwx/copyForAI.nvim]() - Pushed
+* [cxwx/copyForAI.nvim]() - Pushed
 * [macdaddie/ai-proofread.nvim]() - Issuesed
-* [cxwx/homebrew-cxbrew]() - PullRequested
-* [cxwx/homebrew-cxbrew]() - Issuesed
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Patchy rain nearby +38°F**
+**Beijing, China** 🌤️ **Smoke +41°F**
 <!--END_SECTION:weather-->
 
 </div>

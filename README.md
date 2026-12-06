@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Patchy rain nearby +39°F**
+**Beijing, China** 🌤️ **Patchy rain nearby +36°F**
 <!--END_SECTION:weather-->
 
 </div>

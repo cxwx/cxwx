@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [cxwx/nerdfont-web-icons]() - Pushed
 * [cxwx/awesome-neovim]() - Pushed
 * [cxwx/cxMathPreview.nvim]() - Pushed
-* [rockerBOO/awesome-neovim]() - PullRequested
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Patchy rain nearby +36°F**
+**Beijing, China** 🌤️ **Heavy snow +33°F**
 <!--END_SECTION:weather-->
 
 </div>

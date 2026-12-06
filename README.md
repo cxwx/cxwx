@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
-* [cxwx/nerdfont-web-icons]() - Pushed
 * [cxwx/awesome-neovim]() - Pushed
-* [cxwx/cxMathPreview.nvim]() - Pushed
+* [cxwx/homebrew-cxbrew]() - Pushed
+* [cxwx/homebrew-cxbrew]() - Issuesed
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Heavy snow +33°F**
+**Beijing, China** 🌤️ **Smoky haze +28°F**
 <!--END_SECTION:weather-->
 
 </div>

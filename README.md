@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Severe smog +25°F**
+**Beijing, China** 🌤️ **Smoke +23°F**
 <!--END_SECTION:weather-->
 
 </div>

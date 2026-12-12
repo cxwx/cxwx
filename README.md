@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [julienvincent/nvim-paredit]() - Issuesed
+* [qlustered/deepdiff]() - Watched
 * [cxwx/homebrew-cxbrew]() - PullRequested
-* [cxwx/homebrew-cxbrew]() - Issuesed
-* [cxwx/homebrew-cxbrew]() - Pushed
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Smoke +19°F**
+**Beijing, China** 🌤️ **Smoky haze +29°F**
 <!--END_SECTION:weather-->
 
 </div>

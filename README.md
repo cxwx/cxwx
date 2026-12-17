@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Smoky haze +19°F**
+**Beijing, China** 🌤️ **Sunny +33°F**
 <!--END_SECTION:weather-->
 
 </div>

@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [the-shop/mitnc]() - Watched
 * [anthropics/rattle]() - Watched
 * [cxwx/homebrew-cxbrew]() - Createed
-* [cxwx/homebrew-cxbrew]() - PullRequested
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Smoke +21°F**
+**Beijing, China** 🌤️ **Smoky haze +20°F**
 <!--END_SECTION:weather-->
 
 </div>

@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [cxwx/homebrew-cxbrew]() - Createed
+* [cxwx/astroROOT6]() - Createed
 * [cxwx/astroROOT6]() - Pushed
-* [cxwx/astroROOT6]() - Pushed
-* [cxwx/homebrew-cxbrew]() - PullRequested
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Smoke +21°F**
+**Beijing, China** 🌤️ **Smoke +28°F**
 <!--END_SECTION:weather-->
 
 </div>

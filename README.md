@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
-* [folke/todo-comments.nvim]() - Watched
-* [cxwx/homebrew-cxbrew]() - Pushed
-* [cxwx/homebrew-cxbrew]() - Issuesed
+* [HiPhish/rainbow-delimiters.nvim]() - PullRequested
+* [HiPhish/rainbow-delimiters.nvim]() - Forked
+* [ThePrimeagen/refactoring.nvim]() - Issuesed
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Clear  +17°F**
+**Beijing, China** 🌤️ **Clear  +15°F**
 <!--END_SECTION:weather-->
 
 </div>

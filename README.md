@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Clear  +25°F**
+**Beijing, China** 🌤️ **Sunny +20°F**
 <!--END_SECTION:weather-->
 
 </div>

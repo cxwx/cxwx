@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [cxwx/awesome-neovim]() - Createed
+* [Brewforge/homebrew-chinese]() - Watched
 * [rockerBOO/awesome-neovim]() - PullRequested
-* [cxwx/homebrew-cxbrew]() - Pushed
-* [cxwx/homebrew-cxbrew]() - Pushed
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Sunny +30°F**
+**Beijing, China** 🌤️ **Smoke +27°F**
 <!--END_SECTION:weather-->
 
 </div>

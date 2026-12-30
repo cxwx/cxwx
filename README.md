@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Light snow +27°F**
+**Beijing, China** 🌤️ **Severe smog +29°F**
 <!--END_SECTION:weather-->
 
 </div>

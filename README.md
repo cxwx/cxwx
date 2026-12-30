@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [rockerBOO/awesome-neovim]() - PullRequested
 * [cxwx/shadowMyName.nvim]() - Pushed
 * [cxwx/homebrew-cxbrew]() - PullRequested
-* [cxwx/homebrew-cxbrew]() - Issuesed
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Severe smog +29°F**
+**Beijing, China** 🌤️ **Light snow +29°F**
 <!--END_SECTION:weather-->
 
 </div>

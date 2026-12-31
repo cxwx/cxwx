@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Light snow +29°F**
+**Beijing, China** 🌤️ **Light freezing rain +22°F**
 <!--END_SECTION:weather-->
 
 </div>

@@ -34,9 +34,9 @@
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+* [recabarrenluis/Ground-Level-Signatures-of-Gamma-and-Proton-induced-EASs-in-the-PeV]() - Watched
 * [rockerBOO/awesome-neovim]() - PullRequested
 * [cxwx/shadowMyName.nvim]() - Pushed
-* [cxwx/homebrew-cxbrew]() - PullRequested
 <!--END_SECTION:activity-->
 
 ---
@@ -46,7 +46,7 @@
 <div align="center">
 
 <!--START_SECTION:weather-->
-**Beijing, China** 🌤️ **Light freezing rain +22°F**
+**Beijing, China** 🌤️ **Clear  +17°F**
 <!--END_SECTION:weather-->
 
 </div>
